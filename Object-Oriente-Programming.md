@@ -12,7 +12,7 @@ _In this ways, the data structure becomes and object that includes both data and
 Besides that, there are a few other concepts that are needed to understand to go through computer programming. This concepts are useful in your day-to-day.
 
 These are the concepts:
-* **Class:** A category of objects. The class defines all the common properties of the different objects that belong to it.
+* **Class:** In object oriented programming, a class defines certain properties, fields, events, method, etc. A clas defines the kinds of data and the functionality their objects will have.
 * **Information Hiding:** The process of hiding details of an object or function. Information hiding is a powerful  programming technique because if reduces complexity.
 * **Interface:** The languages and codes that the that the applications use to communicate with each other and with the hardware.
 * **Messaging:** Is a form of communication used in object-eriented-programming.
