@@ -1,3 +1,3 @@
 ### This wiki is to write every concept related to Object Oriented Programming(OOP) and another that works with Computer programming.
 
-The first of all is: 
+The first will be: [Pillars of object oriented programming](https://github.com/martincandelarioaguirre/martin_wiki/wiki/Object-Oriente-Programming)
